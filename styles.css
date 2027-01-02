@@ -1016,7 +1016,7 @@ html.js .reveal {
   will-change: opacity, transform;
 }
 
-.reveal.is-in {
+html.js .reveal.is-in {
   opacity: 1;
   transform: none;
 }
@@ -1025,7 +1025,7 @@ html.js .reveal {
   html {
     scroll-behavior: auto;
   }
-  .reveal {
+  html.js .reveal {
     opacity: 1;
     transform: none;
     transition: none;
