@@ -11,7 +11,3 @@
 - 交通資訊（捷運、公車、機場捷運、悠遊卡）
 - 實用資訊（最佳旅遊季節、天氣、電壓插座、語言、貨幣支付、時區）
 - 常見問題（FAQ）
-
-## 相關網站
-
-- [LINDA SHIEH 官方網站](https://lh11m5.github.io/linda-shieh-website/)
