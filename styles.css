@@ -1008,13 +1008,16 @@ a {
 
 /* ------------------------------------------------------------------ 動效 */
 
-html.js .reveal {
-  /* 內容一律可見；只用位移做進場效果，避免未捲到的區塊變成空白 */
-  transform: translateY(14px);
-  transition: transform 0.7s cubic-bezier(0.22, 0.61, 0.36, 1);
+.reveal {
+  opacity: 0;
+  transform: translateY(22px);
+  transition: opacity 0.7s cubic-bezier(0.22, 0.61, 0.36, 1),
+    transform 0.7s cubic-bezier(0.22, 0.61, 0.36, 1);
+  will-change: opacity, transform;
 }
 
-html.js .reveal.is-in {
+.reveal.is-in {
+  opacity: 1;
   transform: none;
 }
 
@@ -1022,7 +1025,7 @@ html.js .reveal.is-in {
   html {
     scroll-behavior: auto;
   }
-  html.js .reveal {
+  .reveal {
     opacity: 1;
     transform: none;
     transition: none;
